@@ -9,3 +9,12 @@ tsconfig.tsbuildinfo
 private/
 .replit
 replit.nix
+
+# Apuntes personales, no se publican
+Kanjis-estudio/
+
+# Archivos de trabajo locales (revisión con Claude), no se suben
+CLAUDE.md
+REGLAS.md
+REVISION.md
+run_claude.sh
