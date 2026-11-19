@@ -9,11 +9,11 @@ Es importante denotar que este fonema es diferente a la doble vocal española. P
 
 Algunos intentos de transliterar este fonema usan una 'h' al final de la vocal a alargar, sin embargo, esto puede generar confusión ya que algunas personas tienden a realizar un sonido expirado con la garganta similar a cuando decimos _¡Ah!_.  
 
-Aunque en el _romaji_ tradicional es normal omitir el uso del _macrón_, para estos apuntes, lo usaremos siempre que podamos. Es por este motivo, que de ahora en adelante escribiremos $r\bar{o}maji$ y lo procuraremos pronunciarlo de manera correcta. 
+Aunque en el _romaji_ tradicional es normal omitir el uso del _macrón_, en mi propuesta de $\mathtt{r \bar{o} maji}_{Ñ}$ lo usaré solo para las palabras en _katakana_, donde la vocal larga se escribe con la raya `ー` (_chōon_), para que el macrón recuerde visualmente a ese signo. Así, escribiremos $r\bar{o}maji$ (ローマ字) y procuraremos pronunciarlo de manera correcta. En _hiragana_, las vocales largas se escriben con la vocal doble o, en el caso de _ou_ y _ei_, con un [[acento circunflejo]].
 
 > [!example] Fonetización de doble vocal
-> | Japonés | _hiragana_ | $\mathtt{r \bar{o} maji}$ | $fonetización$ | Español |
-> | --- | --- | --- | --- | --- | 
-> | 東京  | とうきょう | $t \bar{o} ky \bar{o}$ | $to-kyo-$ | Capital del Este |
-> | ゲーム  | げーむ | $g \bar{e} mu$ | $gue-mu$ | juego |
+> | Japonés | _kana_ | $\mathtt{r \bar{o} maji}$ | $\mathtt{r \bar{o} maji}_{Ñ}$ | $fonetización$ | Español |
+> | --- | --- | --- | --- | --- | --- | 
+> | 東京  | とうきょう | $t \bar{o} ky \bar{o}$ | toûkyoû | $to-kyo-$ | Capital del Este |
+> | ゲーム  | ゲーム | $g \bar{e} mu$ | _gēmu_ | $gue-mu$ | juego |
 

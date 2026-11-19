@@ -12,4 +12,4 @@ Veamos entonces que, por lo menos en español, este símbolo está completamente
 > [!example] Fonetización para 'ha'
 > | Japonés |  $\mathtt{r \bar{o} maji}_{hisp}$ | Español |
 > | --- |  --- | --- | 
-> |あなたの歯は綺麗です| anata no ha ḧa kírei desû | Tus dientes están limpios |
+> |あなたの歯は綺麗です| anata no ha ḧa kíreî desû | Tus dientes están limpios |
