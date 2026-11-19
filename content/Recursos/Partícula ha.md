@@ -7,9 +7,9 @@ Este símbolo nos indica que la vocal 'u', que normalmente no tiene ningún soni
 - pingüino
 - qüestión (forma antigua)
 
-Veamos entonces que, por lo menos en español, este símbolo esta completamente ligado a la vocal 'u', forzando su sonido. Por lo que será fácil recordar cuando veamos la palabra `ḧa` que deberemos pronunciarla como `wa/ua`, y cuando veamos simplemente `ha`, deberá fonetizarse como `hha/jha`.
+Veamos entonces que, por lo menos en español, este símbolo está completamente ligado a la vocal 'u', forzando su sonido. Por lo que será fácil recordar cuando veamos la palabra `ḧa` que deberemos pronunciarla como `wa/ua`, y cuando veamos simplemente `ha`, deberá fonetizarse como `hha/jha`.
 
 > [!example] Fonetización para 'ha'
 > | Japonés |  $\mathtt{r \bar{o} maji}_{hisp}$ | Español |
 > | --- |  --- | --- | 
-> |あなたの歯は綺麗です| anata no ha ḧa kírei desû | Tus dientes están limpios |> 
+> |あなたの歯は綺麗です| anata no ha ḧa kírei desû | Tus dientes están limpios |
