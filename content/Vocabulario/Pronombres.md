@@ -21,7 +21,7 @@ Cariño. (Forma de una esposa para referirse a su marido)
 ---
 # 君
 *きみ, kimí*
-Tú. (informal, raramente usado en kanji)
+Tú. (informal)
 
 ---
 # 彼

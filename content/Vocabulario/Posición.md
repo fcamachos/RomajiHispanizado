@@ -8,7 +8,8 @@ Motó: bajo (guía, supervisión, reglas, la ley...)
 *さげる, sageru* 
 Bajar algo, colgar algo, suspender algo.
 Reducir, disminuir, bajar.
-Calzar, descartar, conceder. 
+Degradar (de puesto o categoría).
+Retirar (p. ej., los platos de la mesa).
 
 ---
 

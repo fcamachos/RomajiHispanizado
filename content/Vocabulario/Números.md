@@ -55,4 +55,4 @@ Diez.
 # 一つ
 *ひとつ, hitotsu*
 Una cosa. (Numeral)
-Primer lugar. (en lista de artículos)
+Por un lado, en primer lugar. (al enumerar razones o argumentos)
