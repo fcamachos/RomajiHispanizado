@@ -4,7 +4,7 @@ El sonido de esta consonante es prácticamente igual al de la 'h' del inglés. E
 
 Este sonido no existe en el español de muchas regiones, aunque sí en el de otras: en el Caribe, Centroamérica, Colombia o Andalucía, la 'j' se pronuncia justamente así. Para que todos tengamos la misma referencia, ejemplificaré con palabras directamente del inglés como: _ham_, _hello_, _hero_, _horror_, etc. 
 
-Sólo con propósito didáctico para estas notas, transcribiré el sonido 'h' por única ocasión con una `hh` para representar el sonido de dicha consonante en el idioma inglés[^1]. 
+Sólo con propósito didáctico, en las fonetizaciones de estas notas transcribiré el sonido 'h' con una `hh` para representar el sonido de dicha consonante en el idioma inglés[^1]. 
 
 Como se puede apreciar en la siguiente tabla, el sonido 'hu' no se encuentra. Esto es porque en japonés, la fonetización cambia a un sonido muy similar al de la letra 'f', pero mucho más suave (aspirada), representado a continuación con $fh$[^2]:
 

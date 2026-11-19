@@ -7,14 +7,12 @@ Es por esto, que me gustaría usar esta misma regla para la propuesta de un [[03
 
 Un ejemplo de esto sería el siguiente:
 
->[!jap] Japonés
+>[!hint] Japonés
 > 私はサッカーが大好きです！
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>Watashi ḧa _sakkā_ ga dáisûki desû!
 
->[!rom] Romaji Hispanizado
->Watashi wa _sakkā_ ga dáisûki desû!
-
->[!esp] Español
->Me gusta mucho el _soccer_! 
+**Traducción:** ¡Me gusta mucho el _soccer_!
 
 
 Como podemos ver, la palabra _soccer_ es un extranjerismo traído del idioma inglés. Y se le puede reconocer fácilmente por la fuente itálica sin que interrumpa innecesariamente la lectura cómoda del resto de la oración. 

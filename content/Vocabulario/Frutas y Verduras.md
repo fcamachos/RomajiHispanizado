@@ -6,3 +6,5 @@ Frijoles, habas, habichuelas.
 # じゃが芋
 *じゃがいも, jagaimo*
 Papa, patata.
+
+---

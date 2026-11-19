@@ -17,7 +17,7 @@ Estos apuntes proponen un **sistema alternativo** para hispanohablantes interesa
 El problema surge cuando descubre que la mayoría de los cursos exigen empezar por el hiragana, lo que podría retrasar su capacidad para mantener conversaciones sencillas durante semanas.
 
 **¿La solución?**  
-Estos apuntes ofrecen un enfoque **práctico y conversacional** mediante un _romaji hispanizado_ ($\mathtt{r \bar{o} maji_{ñ}}$), adaptación del sistema tradicional para hispanohablantes. Priorizan el habla sobre la escritura: aquí no hallarás lecciones de memorización de caracteres, sino herramientas para comunicarte inmediatamente.
+Estos apuntes ofrecen un enfoque **práctico y conversacional** mediante un _romaji hispanizado_ ($\mathtt{r \bar{o} maji}_{Ñ}$), adaptación del sistema tradicional para hispanohablantes. Priorizan el habla sobre la escritura: aquí no hallarás lecciones de memorización de caracteres, sino herramientas para comunicarte inmediatamente.
 
 Por supuesto, si tu meta es vivir o trabajar en Japón, tarde o temprano necesitarás aprender a leer y escribir. Pero si solo quieres interactuar de manera casual, **estos apuntes son para ti**.
 

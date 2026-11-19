@@ -4,17 +4,17 @@ Japón.
 
 ---
 # メキシコ
-*_mekîshikó_*
+*メキシコ, mekishîkó*
 México.
 
 ---
 # ペルー
-*_perū_*
+*ペルー, perū*
 Perú. 
 
 ---
 # アメリカ
-*_amérika_*
+*アメリカ, amérika*
 Estados Unidos. (El continente americano se dice アメリカ大陸, _amerika_ tairiku)
 
 ---

@@ -10,6 +10,6 @@ Este símbolo nos indica que la vocal 'u', que normalmente no tiene ningún soni
 Veamos entonces que, por lo menos en español, este símbolo está completamente ligado a la vocal 'u', forzando su sonido. Por lo que será fácil recordar cuando veamos la palabra `ḧa` que deberemos pronunciarla como `wa/ua`, y cuando veamos simplemente `ha`, deberá fonetizarse como `hha/jha`.
 
 > [!example] Fonetización para 'ha'
-> | Japonés |  $\mathtt{r \bar{o} maji}_{hisp}$ | Español |
+> | Japonés |  $\mathtt{r \bar{o} maji}_{Ñ}$ | Español |
 > | --- |  --- | --- | 
 > |あなたの歯は綺麗です| anata no ha ḧa kíreî desû | Tus dientes están limpios |

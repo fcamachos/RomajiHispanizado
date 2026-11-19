@@ -22,7 +22,7 @@ Las demás vocales largas escritas en _hiragana_ se transcriben con la vocal dob
 Veamos un ejemplo en la siguiente tabla:
 
 > [!example] Uso del acento circunflejo en el $\mathtt{r \bar{o} maji}$ hispanizado
-> | Español | Japonés |  $\mathtt{r \bar{o} maji}_{hisp}$ | fonetización |
+> | Español | Japonés |  $\mathtt{r \bar{o} maji}_{Ñ}$ | fonetización |
 > | --- | --- | --- |  --- |
 > | España | スペイン |  *Sûpein* | ${s_{u}pein}$ |
 > | (nombre de niño) | 康介 | koûsûke | ${k \bar{o} s_{u}ke}$ |

@@ -3,78 +3,121 @@
 ## Presentaciones
 
 ### Nombres
-私は康介です。
-==watashi ḧa koûsûke desû.==
-Yo soy Koûsûke. 
+>[!hint] Japonés
+>私は康介です。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>watashi ḧa koûsûke desû.
+
+**Traducción:** Yo soy Koûsûke.
 
 ---
-あなたはマリアです。
-==anata ḧa _mária_ desû.==
-Tú eres María. 
+>[!hint] Japonés
+>あなたはマリアです。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>anata ḧa _mária_ desû.
+
+**Traducción:** Tú eres María.
 
 ### Nacionalidad
 
-私は日本人です。
-==watashi ḧa nihón jin desû.==
-Yo soy japonés. 
+>[!hint] Japonés
+>私は日本人です。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>watashi ḧa nihónjin desû.
+
+**Traducción:** Yo soy japonés.
 
 ---
-私はメキシコ人です。
-==watashi ḧa _mekîshikó_ jin desû.==
-Yo soy mexicano.
+>[!hint] Japonés
+>私はメキシコ人です。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>watashi ḧa *mekishîkó*jin desû.
+
+**Traducción:** Yo soy mexicano.
 
 ---
-あなたは日本人です。
-==anata ḧa nihón jin desû.==
-Tú eres japonés. 
+>[!hint] Japonés
+>あなたは日本人です。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>anata ḧa nihónjin desû.
+
+**Traducción:** Tú eres japonés.
 
 ---
-彼はアメリカ人です。
-==kare ḧa _amérika_ jin desû.==
-Él es estadounidense. 
+>[!hint] Japonés
+>彼はアメリカ人です。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>kare ḧa *amérika*jin desû.
+
+**Traducción:** Él es estadounidense.
 
 ---
-彼女はペルー人です。
-==kánojo ḧa _perū_ jin desû.==
-Ella es peruana. 
+>[!hint] Japonés
+>彼女はペルー人です。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>kánojo ḧa *perū*jin desû.
+
+**Traducción:** Ella es peruana.
 
 ---
-私達は日本人じゃありません。
-==watáshitachi ḧa nihón jin ja arimasén.==
-Nosotros no somos japoneses. 
+>[!hint] Japonés
+>私達は日本人じゃありません。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>watáshitachi ḧa nihónjin ja arimasén.
+
+**Traducción:** Nosotros no somos japoneses.
 
 ---
-あなた達はアメリカ人じゃありません。
-==anátatachi ḧa _amérika_ jin ja arimasén.==
-Ustedes no son estadounidenses. 
+>[!hint] Japonés
+>あなた達はアメリカ人じゃありません。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>anátatachi ḧa *amérika*jin ja arimasén.
+
+**Traducción:** Ustedes no son estadounidenses.
 
 ---
-彼らはペルー人ではありません。
-==kárera ḧa _perū_ jin deḧa arimasén.==
-Ellos no son peruanos. 
+>[!hint] Japonés
+>彼らはペルー人ではありません。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>kárera ḧa *perū*jin deḧa arimasén.
+
+**Traducción:** Ellos no son peruanos.
 
 
 ## Oraciones simples con 'ga'
 
 
-私は彼女が好きです。
-==watashi ḧa kánojo ga sûki desû.==
-A mí me gusta ella.
+>[!hint] Japonés
+>私は彼女が好きです。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>watashi ḧa kánojo ga sûki desû.
+
+**Traducción:** A mí me gusta ella.
 
 ---
-あなたは彼が好きです。
-==anata ḧa kare ga sûki desû.==
-A ti te gusta él. 
+>[!hint] Japonés
+>あなたは彼が好きです。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>anata ḧa kare ga sûki desû.
+
+**Traducción:** A ti te gusta él.
 
 ---
 
 
 ## Oraciones simples con uso de 'mo'
 
-私もメキシコ人です。
-==watashi mo _mekîshikó_ jin desû.==
-Yo también soy mexicano. 
+>[!hint] Japonés
+>私もメキシコ人です。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>watashi mo *mekishîkó*jin desû.
 
-彼女も嬉しいです。
-==kánojo mo uréshii desû.==
-Ella también está feliz.
+**Traducción:** Yo también soy mexicano.
+
+---
+>[!hint] Japonés
+>彼女も嬉しいです。
+>>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
+>>kánojo mo uréshíi desû.
+
+**Traducción:** Ella también está feliz.

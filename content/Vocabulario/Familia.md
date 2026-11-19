@@ -1,6 +1,6 @@
 # お母さん
 *おかあさん, okaasan*
-Madre.
+Madre. (Respetuoso: para hablar de la madre de otra persona o para dirigirse a la propia)
 
 ---
 # 母
@@ -10,7 +10,7 @@ Madre. (Humilde: para hablar de la propia madre ante otras personas)
 ---
 # お父さん
 *おとうさん, otoûsan*
-Padre.
+Padre. (Respetuoso: para hablar del padre de otra persona o para dirigirse al propio)
 
 ---
 # 父

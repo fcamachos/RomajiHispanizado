@@ -1,5 +1,5 @@
 # 私
-*watashi*
+*わたし, watashi*
 Yo. (formal)
 
 ---

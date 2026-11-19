@@ -12,7 +12,7 @@ Además, ocurre en ocasiones que algunas palabras cuentan con un énfasis en dos
 Por ejemplo:
 
 > [!example] Palabras con doble tilde
-> | Español | Japonés | _hiragana_ | $\mathtt{r \bar{o} maji}_{hisp}$ |
+> | Español | Japonés | _hiragana_ | $\mathtt{r \bar{o} maji}_{Ñ}$ |
 > | --- | --- | --- | --- |
 > | Feliz | 嬉しい | うれしい | uréshíi |
 > | Acento intermedio | 中高型 | なかだかがた | nákadákagatá | 
