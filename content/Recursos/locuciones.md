@@ -7,17 +7,17 @@ Algunos ejemplos son:
 
 **Locuciones Nominales (funcionan como sustantivos):**
 
-- **agua ardiente:** (licor fuerte)
 - **caballo de batalla:** (tema o argumento principal que se defiende con insistencia)
+- **cabeza de turco:** (persona a la que se culpa de lo que han hecho otros)
 - **cabeza rapada:** (persona con el pelo muy corto o afeitado)
 - **fin de semana:** (sábado y domingo)
 - **luna de miel:** (viaje o periodo inmediatamente posterior al matrimonio)
+- **media naranja:** (pareja sentimental)
 - **mesa redonda:** (reunión para discutir un tema con participación igualitaria)
 - **ojo de buey:** (ventana circular pequeña)
 - **paño de lágrimas:** (persona o cosa que sirve de consuelo)
 - **pie de rey:** (instrumento de medición de precisión, también llamado calibrador Vernier)
 - **punto de vista:** (opinión o manera de considerar algo)
-- **telaraña:** (red que tejen las arañas)
 - **viejo verde:** (hombre mayor con interés sexual inapropiado hacia personas más jóvenes)
 
 **Locuciones Adjetivas (funcionan como adjetivos):**
@@ -56,3 +56,10 @@ Algunos ejemplos son:
 - **a pesar de que:** (aunque)
 - **con tal de que:** (siempre que)
 - **sin embargo:** (no obstante)
+
+## No confundir con palabras compuestas
+
+Algunas palabras nacieron de la unión de otras dos, pero hoy se escriben juntas y funcionan como una sola palabra. No son locuciones, sino **palabras compuestas**:
+
+- **aguardiente:** de *agua ardiente* (licor fuerte)
+- **telaraña:** de *tela de araña* (red que tejen las arañas)

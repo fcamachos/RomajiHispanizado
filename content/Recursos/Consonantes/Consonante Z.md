@@ -4,7 +4,7 @@ Este, tal vez sea el fonema más complicado para los hispanohablantes, pues es u
 
 Este fonema podríamos representarlo como un $ds$ en español. Para estos apuntes, la representación que usaremos será la de $dz$. 
 
-De este modo, cuando veas la palabra 'continuará' _tsuzuku_ `つずく`, puedas leerla como $tsudzuku$. 
+De este modo, cuando veas la palabra 'continuará' _tsuzuku_ `つづく`, puedas leerla como $tsudzuku$. Observa que aquí el sonido _zu_ se escribe con `づ` y no con `ず`: en el japonés actual ambas se pronuncian igual y en _romaji_ se escriben igual (_zu_).
 
 > [!example] Fonetización de la consonante 'z'
 > | Japonés | _romaji_ | $fonetización$ |

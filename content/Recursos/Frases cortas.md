@@ -31,7 +31,7 @@ Tú eres japonés.
 ---
 彼はアメリカ人です。
 ==kare ḧa _amérika_ jin desû.==
-Él es norteamericano. 
+Él es estadounidense. 
 
 ---
 彼女はペルー人です。
@@ -46,7 +46,7 @@ Nosotros no somos japoneses.
 ---
 あなた達はアメリカ人じゃありません。
 ==anátatachi ḧa _amérika_ jin ja arimasén.==
-Ustedes no son norteamericanos. 
+Ustedes no son estadounidenses. 
 
 ---
 彼らはペルー人ではありません。
@@ -54,7 +54,7 @@ Ustedes no son norteamericanos.
 Ellos no son peruanos. 
 
 
-## Oraciones simples con objeto directo
+## Oraciones simples con 'ga'
 
 
 私は彼女が好きです。

@@ -15,7 +15,7 @@ Perú.
 ---
 # アメリカ
 *_amérika_*
-América. 
+Estados Unidos. (El continente americano se dice アメリカ大陸, _amerika_ tairiku)
 
 ---
 

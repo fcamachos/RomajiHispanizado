@@ -26,7 +26,7 @@ Recuerde que debe usarse la fonetización estándar del [[02#Romaji estandarizad
 |  h/f  | ハ<br>ha  | ヒ<br>hi  | フ<br>fu  | ヘ<br>he  | ホ<br>ho  | ヒャ<br>hya | ヒュ<br>hyu | ヒョ<br>hyo |     |
 |   f   | ファ<br>fa | フィ<br>fi | フ<br>fu  | フェ<br>fe | フォ<br>fo |           |           |           |     |
 |   b   | バ<br>ba  | ビ<br>bi  | ブ<br>bu  | ベ<br>be  | ボ<br>bo  | ビャ<br>bya | ビュ<br>byu | ビョ<br>byo |     |
-|   p   | パ<br>pa  | ピ<br>pi  | プ<br>pu  | ぺ<br>pe  | ポ<br>po  | ピャ<br>pya | ピュ<br>pyu | ピョ<br>pyo |     |
+|   p   | パ<br>pa  | ピ<br>pi  | プ<br>pu  | ペ<br>pe  | ポ<br>po  | ピャ<br>pya | ピュ<br>pyu | ピョ<br>pyo |     |
 |   m   | マ<br>ma  | ミ<br>mi  | ム<br>mu  | メ<br>me  | モ<br>mo  | ミャ<br>mya | ミュ<br>myu | ミョ<br>myo |     |
 |   r   | ラ<br>ra  | リ<br>ri  | ル<br>ru  | レ<br>re  | ロ<br>ro  | リャ<br>rya | リュ<br>ryu | リョ<br>ryo |     |
 |   w   | ワ<br>wa  | ウィ<br>wi |          | ウェ<br>we | ヲ<br>wo  |           |           |           |     |

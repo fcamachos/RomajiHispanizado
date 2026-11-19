@@ -1,6 +1,11 @@
 # 大きい
 *おおきい, ookii*
-Grande, largo. 
+Grande. 
+
+---
+# 長い
+*ながい, nagái*
+Largo (en longitud o en duración). 
 
 ---
 # 好き
