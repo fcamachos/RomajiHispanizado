@@ -7,12 +7,28 @@ En japonés, la entonación se enfoca en algunas `moras`, que son unidades de du
 
 En estos apuntes nos enfocaremos únicamente en la pronunciación de la capital, _Tokyo_. Además, debemos esclarecer que estas acentuaciones son distintas a las del español: no se pronuncian con más fuerza, sino con un **tono más alto** (más agudo), como una nota musical. 
 
-Además, ocurre en ocasiones que algunas palabras cuentan con un énfasis en dos `moras`. A estos casos, los denotaremos con tildes en donde sea que se tenga que hacer énfasis, mientras que las vocales sin tilde se mantendrán con un tono fonético inferior. 
+#### Los cuatro patrones
 
-Por ejemplo:
+Cada palabra tiene su melodía, es decir, qué moras suenan altas y cuáles bajas. En el japonés de Tokio, por lo general, la primera y la segunda mora tienen tonos distintos: si la primera es baja, la segunda es alta, y al revés. Después, el tono puede bajar una vez o no bajar nunca. Según dónde baje, hay cuatro patrones[^1]:
 
-> [!example] Palabras con doble tilde
-> | Español | Japonés | _hiragana_ | $\mathtt{r \bar{o} maji}_{Ñ}$ |
-> | --- | --- | --- | --- |
-> | Feliz | 嬉しい | うれしい | uréshíi |
-> | Acento intermedio | 中高型 | なかだかがた | nákadákagatá | 
+> [!example] Patrones de acento
+> En la columna «Melodía», las moras altas van en **negrita** y ꜜ marca dónde baja el tono.
+>
+> | Patrón | Qué hace el tono | Melodía | $\mathtt{r \bar{o} maji}_{Ñ}$ | Español |
+> | --- | --- | --- | --- | --- |
+> | _heiban_ (平板型, «plano») | sube y no baja | さ**け** | _saké_ (酒) | alcohol |
+> | _atamadaka_ (頭高型, «alto al principio») | empieza alto y baja | **さ**ꜜけ | _sake_ (鮭) | salmón |
+> | _nakadaka_ (中高型, «alto en medio») | sube y baja dentro de la palabra | な**が**ꜜい | _nagái_ (長い) | largo |
+> | _odaka_ (尾高型, «alto al final») | sube y baja en la partícula siguiente | は**し**ꜜ | _hashí_ (橋) | puente |
+
+Más ejemplos: _toûkyóû_ (東京, と**うきょう**, _heiban_), _neko_ (猫, **ね**ꜜこ, _atamadaka_), _ureshíi_ (嬉しい, う**れし**ꜜい, _nakadaka_), _haná_ (花, は**な**ꜜ, _odaka_).
+
+#### _heiban_ y _odaka_: iguales en la palabra sola
+
+En la palabra sola, el _heiban_ y el _odaka_ suenan igual: el tono sube y se queda arriba hasta el final. La diferencia aparece en la partícula que va después: con el _heiban_ sigue alta, y con el _odaka_ baja. Por ejemplo, 鼻 (nariz) y 花 (flor) se escriben las dos _haná_, pero con が suenan distinto: は**なが** (鼻が) frente a は**な**ꜜが (花が). Lo veremos con más detalle al hablar de las oraciones.
+
+#### ¿Y la tilde?
+
+Una palabra puede tener varias moras altas (と**うきょう**), pero en el $\mathtt{r \bar{o} maji}_{Ñ}$ marco solo una: la última mora alta, justo antes de que baje el tono. Lo explico en [[03#Dónde va la tilde|el capítulo 3]].
+
+[^1]: Los patrones de estos apuntes están tomados de [OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/) y de [Suzuki-kun](https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing/index).
