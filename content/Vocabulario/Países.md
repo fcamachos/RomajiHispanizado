@@ -4,7 +4,7 @@ Japón.
 
 ---
 # メキシコ
-*メキシコ, mekishîkó*
+*メキシコ, mekîshîkó*
 México.
 
 ---

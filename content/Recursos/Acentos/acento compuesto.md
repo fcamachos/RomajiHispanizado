@@ -25,10 +25,10 @@ Más ejemplos: _toûkyóû_ (東京, と**うきょう**, _heiban_), _neko_ (猫
 
 #### _heiban_ y _odaka_: iguales en la palabra sola
 
-En la palabra sola, el _heiban_ y el _odaka_ suenan igual: el tono sube y se queda arriba hasta el final. La diferencia aparece en la partícula que va después: con el _heiban_ sigue alta, y con el _odaka_ baja. Por ejemplo, 鼻 (nariz) y 花 (flor) se escriben las dos _haná_, pero con が suenan distinto: は**なが** (鼻が) frente a は**な**ꜜが (花が). Lo veremos con más detalle al hablar de las oraciones.
+En la palabra sola, el _heiban_ y el _odaka_ suenan igual: el tono sube y se queda arriba hasta el final. La diferencia aparece en la partícula que va después: con el _heiban_ sigue alta, y con el _odaka_ baja. Por ejemplo, 鼻 (nariz) y 花 (flor) se escriben las dos _haná_, pero con が suenan distinto: は**なが** (鼻が) frente a は**な**ꜜが (花が). Lo veremos con más detalle en [[acento en la oración]].
 
 #### ¿Y la tilde?
 
 Una palabra puede tener varias moras altas (と**うきょう**), pero en el $\mathtt{r \bar{o} maji}_{Ñ}$ marco solo una: la última mora alta, justo antes de que baje el tono. Lo explico en [[03#Dónde va la tilde|el capítulo 3]].
 
-[^1]: Los patrones de estos apuntes están tomados de [OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/) y de [Suzuki-kun](https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing/index).
+[^1]: Los patrones de estos apuntes están tomados de [OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/) y de [Suzuki-kun](https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing/index). Ver [[Fuentes]].

@@ -31,7 +31,7 @@
 >[!hint] Japonés
 >私はメキシコ人です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>watashi ḧa *mekishîkó*jin desû.
+>>watashi ḧa *mekîshîkó*jin desû.
 
 **Traducción:** Yo soy mexicano.
 
@@ -110,7 +110,7 @@
 >[!hint] Japonés
 >私もメキシコ人です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>watashi mo *mekishîkó*jin desû.
+>>watashi mo *mekîshîkó*jin desû.
 
 **Traducción:** Yo también soy mexicano.
 
