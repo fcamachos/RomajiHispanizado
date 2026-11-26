@@ -16,7 +16,7 @@ const config: QuartzConfig = {
             provider: "plausible",
         },
         locale: "es-ES",
-        baseUrl: "quartz.jzhao.xyz",
+        baseUrl: "fcamachos.github.io/RomajiHispanizado",
         ignorePatterns: ["private", "templates", ".obsidian"],
         defaultDateType: "created",
             theme: {
