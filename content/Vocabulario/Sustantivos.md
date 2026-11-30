@@ -1,9 +1,9 @@
 # 人
-*ひと, hitó, じん, jin*
+*ひと, hîtó, じん, jin*
 Persona. Gente. 
-Como sufijo (_-jin_): persona de un país, por ejemplo _nihónjin_ (japonés).
+Como sufijo (_-jin_): persona de un país, por ejemplo _nihonjín_ (japonés).
 
 ---
 # 値引き
-*ねびき, nebiki*
+*ねびき, nebikí*
 Descuento. 

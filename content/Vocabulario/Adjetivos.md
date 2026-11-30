@@ -1,5 +1,5 @@
 # 大きい
-*おおきい, ookii*
+*おおきい, ookíi*
 Grande. 
 
 ---
@@ -9,12 +9,12 @@ Largo (en longitud o en duración).
 
 ---
 # 好き
-*すき, sûki*
+*すき, sûkí*
 Gusta, agrada. Favorito. Estar enamorado. 
 
 ---
 # 嬉しい
-*うれしい, uréshíi*
+*うれしい, ureshíi*
 Feliz, content@. 
 
 ---

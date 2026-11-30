@@ -4,7 +4,7 @@ En el japonés, la consonante 'y' sólo se escribe junto a tres vocales: a, u, o
 
 La manera en que pronunciamos estos sonidos en español (por lo menos en buena parte de México), es muy similar a $lla$, $llu$, $llo$ o $ya$, $yu$, $yo$. Sin embargo, los japoneses tienden a dar una entonación más suave, muy similar al de los diptongos 'ia', 'io', 'iu'.
 
-De este modo, cuando veas la palabra 'descansa bien' _oyasumi_ `おやすみ`,  puedas leerla como $oiasumi$ o directamente como $oyasumi$[^1].
+De este modo, cuando veas la palabra 'descansa bien' _oyasumí_ `おやすみ`,  puedas leerla como $oiasum\acute{\imath}$ o directamente como $oyasum\acute{\imath}$[^1].
 
 > [!example] Fonetización de la consonante 'y'
 > | Japonés | _romaji_ | $fonetización$ |

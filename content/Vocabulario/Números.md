@@ -32,7 +32,7 @@ Seis.
 
 ---
 # 七
-*しち, shichí, なな, nana*
+*しち, shîchí, なな, nana*
 Siete. 
 
 ---
@@ -42,17 +42,17 @@ Ocho.
 
 ---
 # 九
-*きゅう, kyuu*
+*きゅう, kyúu*
 Nueve.
 
 ---
 # 十
-*じゅう, juu, とお, too*
+*じゅう, júu, とお, tóo*
 Diez.
 
 ---
 
 # 一つ
-*ひとつ, hitotsu*
+*ひとつ, hîtotsu*
 Una cosa. (Numeral)
 Por un lado, en primer lugar. (al enumerar razones o argumentos)

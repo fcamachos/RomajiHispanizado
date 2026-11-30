@@ -1,5 +1,5 @@
 # お母さん
-*おかあさん, okaasan*
+*おかあさん, okáasan*
 Madre. (Respetuoso: para hablar de la madre de otra persona o para dirigirse a la propia)
 
 ---
@@ -14,12 +14,12 @@ Padre. (Respetuoso: para hablar del padre de otra persona o para dirigirse al pr
 
 ---
 # 父
-*ちち, chichi*
+*ちち, chîchí*
 Padre. (Humilde: para hablar del propio padre ante otras personas)
 
 ---
 # お兄さん
-*おにいさん, oniisan*
+*おにいさん, oníisan*
 Hermano mayor. (Respetuoso: para hablar del hermano de otra persona o para dirigirse al propio)
 
 ---
@@ -30,22 +30,22 @@ Hermano mayor. (Humilde: para hablar del propio hermano ante otras personas)
 
 ---
 # お姉さん
-*おねえさん, oneesan*
+*おねえさん, onéesan*
 Hermana mayor. (Respetuoso: para hablar de la hermana de otra persona o para dirigirse a la propia)
 
 ---
 # 姉
-*あね, ane*
+*あね, ané*
 Hermana mayor. (Humilde: para hablar de la propia hermana ante otras personas)
 
 ---
 # 弟
-*おとうと, otoûto*
+*おとうと, otoûtó*
 Hermano menor.
 
 ---
 # 妹
-*いもうと, imoûto*
+*いもうと, imoûtó*
 Hermana menor.
 
 ---

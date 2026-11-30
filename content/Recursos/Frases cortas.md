@@ -71,7 +71,7 @@
 >[!hint] Japonés
 >あなた達はアメリカ人じゃありません。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>anatátachi ḧa *ameriká*jin ja arimasén.
+>>anátatachi ḧa *ameriká*jin ja arimasén.
 
 **Traducción:** Ustedes no son estadounidenses.
 

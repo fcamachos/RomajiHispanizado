@@ -10,7 +10,7 @@ Un ejemplo de esto sería el siguiente:
 >[!hint] Japonés
 > 私はサッカーが大好きです！
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Watashi ḧa _sakkā_ ga dáisûki desû!
+>>Watashí ḧa _sakkā_ ga dáisûki desû!
 
 **Traducción:** ¡Me gusta mucho el _soccer_!
 

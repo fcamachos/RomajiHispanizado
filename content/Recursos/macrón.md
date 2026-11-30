@@ -11,5 +11,5 @@ Un ejemplo reconocible sería imaginar un grito (¡Ahh!).
 En $\mathtt{r \bar{o} maji}_{Ñ}$, el macrón se usa **solo** para las palabras en _katakana_ que llevan la raya `ー`, como _gēmu_ (ゲーム). Ver [[Vocales largas]].
 
 >[!warning] ¡Cuidado!
-No se debe confundir con una doble vocal (cooperar, leer).
+> No se debe confundir con una doble vocal (cooperar, leer).
 

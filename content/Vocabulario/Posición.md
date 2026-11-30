@@ -1,6 +1,6 @@
 # 下
-*した, shitá, もと, motó*
-Shitá: Debajo, abajo, joven, fondo, por debajo, justo después de. 
+*した, shîtá, もと, motó*
+Shîtá: Debajo, abajo, joven, fondo, por debajo, justo después de. 
 Motó: bajo (guía, supervisión, reglas, la ley...)
 
 ---

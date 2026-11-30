@@ -4,7 +4,7 @@ Frijoles, habas, habichuelas.
 
 ---
 # じゃが芋
-*じゃがいも, jagaimo*
+*じゃがいも, jagaimó*
 Papa, patata.
 
 ---

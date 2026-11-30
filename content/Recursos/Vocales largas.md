@@ -14,6 +14,6 @@ Aunque en el _romaji_ tradicional es normal omitir el uso del _macrón_, en mi p
 > [!example] Fonetización de doble vocal
 > | Japonés | _kana_ | $\mathtt{r \bar{o} maji}$ | $\mathtt{r \bar{o} maji}_{Ñ}$ | $fonetización$ | Español |
 > | --- | --- | --- | --- | --- | --- | 
-> | 東京  | とうきょう | $t \bar{o} ky \bar{o}$ | toûkyoû | $to-kyo-$ | Capital del Este |
+> | 東京  | とうきょう | $t \bar{o} ky \bar{o}$ | toûkyóû | $to-ky\acute{o}-$ | Capital del Este |
 > | ゲーム  | ゲーム | $g \bar{e} mu$ | _gēmu_ | $gue-mu$ | juego |
 

@@ -1,5 +1,5 @@
 # 私
-*わたし, watashi*
+*わたし, watashí*
 Yo. (formal)
 
 ---
@@ -14,7 +14,7 @@ Yo. (masculino, informal)
 
 ---
 # 貴方
-*あなた, anata*
+*あなた, anáta*
 Tú. (usualmente sólo se escribe en kana)
 Cariño. (Forma de una esposa para referirse a su marido)
 
@@ -37,7 +37,7 @@ Novia.
 
 ---
 # 私達
-*わたしたち, watáshitachi*
+*わたしたち, watáshîtachi*
 Nosotros. 
 
 ---
