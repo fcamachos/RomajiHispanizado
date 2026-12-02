@@ -1,4 +1,3 @@
-import { title } from "node:process"
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 
@@ -18,7 +17,10 @@ export const sharedPageComponents: SharedLayout = {
 // components for pages that display a single page (e.g. a single note)
 export const defaultContentPageLayout: PageLayout = {
   beforeBody: [
-    Component.Breadcrumbs(),
+    Component.ConditionalRender({
+      component: Component.Breadcrumbs(),
+      condition: (page) => page.fileData.slug !== "index",
+    }),
     Component.ArticleTitle(),
     Component.ContentMeta(),
     Component.TagList(),
@@ -28,10 +30,11 @@ export const defaultContentPageLayout: PageLayout = {
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
+    Component.MobileOnly(Component.Explorer({ title: "Explorar", folderClickBehavior: "collapse" })),
     Component.DesktopOnly(Component.TableOfContents()),
   ],
   right: [
-    Component.DesktopOnly(Component.Explorer({title:"Explorar"})),
+    Component.DesktopOnly(Component.Explorer({ title: "Explorar", folderClickBehavior: "collapse" })),
     Component.Graph(),
     Component.Backlinks(),
   ],
@@ -45,7 +48,7 @@ export const defaultListPageLayout: PageLayout = {
     Component.MobileOnly(Component.Spacer()),
     Component.Search(),
     Component.Darkmode(),
-    Component.DesktopOnly(Component.Explorer()),
+    Component.Explorer({ title: "Explorar", folderClickBehavior: "collapse" }),
   ],
   right: [],
 }
