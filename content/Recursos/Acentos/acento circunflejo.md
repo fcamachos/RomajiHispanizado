@@ -1,9 +1,13 @@
-### **Acento Circunflejo: Marcando Vocales Débiles**
+---
+title: Acento circunflejo
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2025-06-06 16:05
+---
+Para señalar vocales con sonido casi imperceptible, recupero un diacrítico en desuso en español: el _acento circunflejo_ (ˆ). Aunque actualmente no tiene función en nuestro idioma, sigue disponible en teclados por su uso en otras lenguas romances.
 
-Para señalar vocales con sonido casi imperceptible, recuperamos un diacrítico en desuso en español: el _acento circunflejo_ (ˆ). Aunque actualmente no tiene función en nuestro idioma, sigue disponible en teclados por su uso en otras lenguas romances.
-
-
-Para fines de uso en estos apuntes, me tomé la libertad de establecer una simple regla: *si una vocal tiene un acento circunflejo encima, dicha vocal es tan débil que prácticamente pierde su sonido y además, alarga el sonido de la vocal anterior si es que hubiese alguna*.
+Para fines de uso en estos apuntes, me tomé la libertad de establecer una simple regla: *si una vocal tiene un acento circunflejo encima, dicha vocal es tan débil que prácticamente pierde su sonido y, si la letra inmediatamente anterior es una vocal, alarga su sonido*.
 
 >[!hint] _Una vocal con acento circunflejo (î, û):_
 >1. Pierde casi por completo su sonido.
@@ -21,12 +25,12 @@ Las demás vocales largas escritas en _hiragana_ se transcriben con la vocal dob
 
 Veamos un ejemplo en la siguiente tabla:
 
-> [!example] Uso del acento circunflejo en el $\mathtt{r \bar{o} maji}$ hispanizado
+> [!example] Uso del acento circunflejo en el $\mathtt{r \bar{o} maji}_{Ñ}$
 > | Español | Japonés |  $\mathtt{r \bar{o} maji}_{Ñ}$ | fonetización |
 > | --- | --- | --- |  --- |
-> | España | スペイン |  *Sûpéin* | ${s_{u}p\acute{e}in}$ |
-> | (nombre de niño) | 康介 | kóûsûke | ${k \acute{\bar{o}} s_{u}ke}$ |
-> | Gustar | 好き | sûkí | ${s_{u}k\acute{\imath}}$ |
-> | Gracias | ありがとう |  arígatoû | ${ar\acute{\imath}gat \bar{o}}$ |
-> | Profesor | 先生 | senséî | ${sens \acute{\bar{e}}}$ |
+> | España | スペイン |  *Sûpéin* | $\mathtt{s_{u}péin}$ |
+> | (nombre de niño) | 康介 | kóûsûke | $\mathtt{kóos_{u}ke}$ |
+> | Gustar | 好き | sûkí | $\mathtt{s_{u}kí}$ |
+> | Gracias | ありがとう |  arígatoû | $\mathtt{arígatoo}$ |
+> | Profesor | 先生 | senséî | $\mathtt{sensée}$ |
 

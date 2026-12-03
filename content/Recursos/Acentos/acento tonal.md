@@ -1,13 +1,19 @@
+---
+title: Acento tonal
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2025-06-06 16:05
+aliases:
+  - Recursos/Acentos/acento compuesto
+---
+En español, estamos acostumbrados a que las palabras tengan una sola sílaba tónica, que además suele tener un peso importante en la entonación. Sin embargo, en japonés, no existen las sílabas tónicas tal como en español.
 
-### Acento compuesto
+En japonés, la entonación se enfoca en algunas _moras_, que son unidades de duración iguales o menores que una sílaba: か es una mora, pero en にほん (*nihon*) la ん final también cuenta como una mora por sí sola (ni・ho・n). Esta entonación dependerá mucho de la zona en donde se esté hablando, es decir, no es la misma acentuación en el norte de Japón que en la capital. 
 
-En español, estamos acostumbrados a que las palabras tienen únicamente una sílaba tónica, además, esta suele tener un peso importante en la entonación. Sin embargo, en japonés, no existen las sílabas tónicas tal como en español.
+En estos apuntes nos enfocaremos únicamente en la pronunciación de la capital, Tokio. Además, debemos aclarar que estas acentuaciones son distintas a las del español: no se pronuncian con más fuerza, sino con un **tono más alto** (más agudo), como una nota musical. 
 
-En japonés, la entonación se enfoca en algunas `moras`, que son unidades de duración iguales o menores que una sílaba: か es una mora, pero en にほん (*nihon*) la ん final también cuenta como una mora por sí sola (ni・ho・n). Esta entonación dependerá mucho de la zona en donde se esté hablando, es decir, no es la misma acentuación en el norte de Japón que en la capital. 
-
-En estos apuntes nos enfocaremos únicamente en la pronunciación de la capital, _Tokyo_. Además, debemos esclarecer que estas acentuaciones son distintas a las del español: no se pronuncian con más fuerza, sino con un **tono más alto** (más agudo), como una nota musical. 
-
-#### Los cuatro patrones
+## Los cuatro patrones
 
 Cada palabra tiene su melodía, es decir, qué moras suenan altas y cuáles bajas. En el japonés de Tokio, por lo general, la primera y la segunda mora tienen tonos distintos: si la primera es baja, la segunda es alta, y al revés. Después, el tono puede bajar una vez o no bajar nunca. Según dónde baje, hay cuatro patrones[^1]:
 
@@ -16,18 +22,18 @@ Cada palabra tiene su melodía, es decir, qué moras suenan altas y cuáles baja
 >
 > | Patrón | Qué hace el tono | Melodía | $\mathtt{r \bar{o} maji}_{Ñ}$ | Español |
 > | --- | --- | --- | --- | --- |
-> | _heiban_ (平板型, «plano») | sube y no baja | さ**け** | _saké_ (酒) | alcohol |
-> | _atamadaka_ (頭高型, «alto al principio») | empieza alto y baja | **さ**ꜜけ | _sake_ (鮭) | salmón |
-> | _nakadaka_ (中高型, «alto en medio») | sube y baja dentro de la palabra | な**が**ꜜい | _nagái_ (長い) | largo |
-> | _odaka_ (尾高型, «alto al final») | sube y baja en la partícula siguiente | は**し**ꜜ | _hashí_ (橋) | puente |
+> | _heiban_ (平板型, «plano») | sube y no baja | さ**け** | saké (酒) | alcohol |
+> | _atamadaka_ (頭高型, «alto al principio») | empieza alto y baja | **さ**ꜜけ | sake (鮭) | salmón |
+> | _nakadaka_ (中高型, «alto en medio») | sube y baja dentro de la palabra | な**が**ꜜい | nagái (長い) | largo |
+> | _odaka_ (尾高型, «alto al final») | sube y baja en la partícula siguiente | は**し**ꜜ | hashí (橋) | puente |
 
 Más ejemplos: _toûkyóû_ (東京, と**うきょう**, _heiban_), _neko_ (猫, **ね**ꜜこ, _atamadaka_), _ureshíi_ (嬉しい, う**れし**ꜜい, _nakadaka_), _haná_ (花, は**な**ꜜ, _odaka_).
 
-#### _heiban_ y _odaka_: iguales en la palabra sola
+## _Heiban_ y _odaka_: iguales en la palabra sola
 
 En la palabra sola, el _heiban_ y el _odaka_ suenan igual: el tono sube y se queda arriba hasta el final. La diferencia aparece en la partícula que va después: con el _heiban_ sigue alta, y con el _odaka_ baja. Por ejemplo, 鼻 (nariz) y 花 (flor) se escriben las dos _haná_, pero con が suenan distinto: は**なが** (鼻が) frente a は**な**ꜜが (花が). Lo veremos con más detalle en [[acento en la oración]].
 
-#### ¿Y la tilde?
+## ¿Y la tilde?
 
 Una palabra puede tener varias moras altas (と**うきょう**), pero en el $\mathtt{r \bar{o} maji}_{Ñ}$ marco solo una: la última mora alta, justo antes de que baje el tono. Lo explico en [[03#Dónde va la tilde|el capítulo 3]].
 

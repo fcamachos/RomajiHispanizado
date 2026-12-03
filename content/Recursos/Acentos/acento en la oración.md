@@ -1,8 +1,13 @@
-# Acento en la oración
-
+---
+title: Acento en la oración
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2026-11-25 22:54
+---
 En el [[03#Una palabra sola no suena igual en una oración|capítulo 3]] vimos que la tilde marca la melodía de la palabra **sola**. Dentro de una oración, las palabras se juntan y la melodía cambia. Aquí veremos cómo, con ejemplos tomados de [[Fuentes|Suzuki-kun]].
 
-En esta nota, como en [[acento compuesto]], las moras altas van en **negrita** y ꜜ marca dónde baja el tono.
+En esta nota, como en [[acento tonal]], las moras altas van en **negrita** y ꜜ marca dónde baja el tono.
 
 ## La partícula delata el patrón
 
@@ -15,10 +20,10 @@ Por eso, **solo en esta nota**, la partícula lleva tilde cuando se queda alta: 
 > [!example] Nariz o flor
 > | Japonés | Melodía | $\mathtt{r \bar{o} maji}_{Ñ}$ | Español |
 > | --- | --- | --- | --- |
-> | 鼻がほしい | は**ながほし**ꜜい | _haná gá hoshíi_ | Quiero una nariz |
-> | 花がほしい | は**な**ꜜがほ**し**ꜜい | _haná ga hoshíi_ | Quiero una flor |
-> | 鼻をください | は**なをくださ**ꜜい | _haná ó kudasái_ | Deme una nariz |
-> | 花をください | は**な**ꜜをください | _haná o kudasái_ | Deme una flor |
+> | 鼻がほしい | は**ながほし**ꜜい | haná gá hoshíi | Quiero una nariz |
+> | 花がほしい | は**な**ꜜがほ**し**ꜜい | haná ga hoshíi | Quiero una flor |
+> | 鼻をください | は**なをくださ**ꜜい | haná ó kudasái | Deme una nariz |
+> | 花をください | は**な**ꜜをください | haná o kudasái | Deme una flor |
 
 ## Después de una bajada, lo que sigue queda bajo
 
@@ -34,7 +39,7 @@ Con _saké_ (_heiban_), _desu_ se queda arriba hasta la _de_; con _sake_ (_atama
 
 ## Las preguntas suben al final
 
-En una pregunta con _ka_, la voz sube al final, como en español: _saké desû ka?_ Esa subida es de la oración, no de la palabra, así que no cambia las tildes.
+En una pregunta con _ka_, la voz sube al final, como en español: _¿saké desû ka?_ Esa subida es de la oración, no de la palabra, así que no cambia las tildes.
 
 ## Cuento: «Quiero una nariz»
 
@@ -87,7 +92,7 @@ El demonio se sorprendió un poco, pero pensó que esa flor era muy hermosa. El 
 >
 > | | Melodía | $\mathtt{r \bar{o} maji}_{Ñ}$ | Se entiende |
 > | --- | --- | --- | --- |
-> | Lo que dijo | は**な**ꜜがほ**し**ꜜい | _haná ga hoshíi_ | Quiero una flor |
-> | Lo que debió decir | は**ながほし**ꜜい | _haná gá hoshíi_ | Quiero una nariz |
+> | Lo que dijo | は**な**ꜜがほ**し**ꜜい | haná ga hoshíi | Quiero una flor |
+> | Lo que debió decir | は**ながほし**ꜜい | haná gá hoshíi | Quiero una nariz |
 >
 > Para pedir una nariz, la voz sube en _na_ y se queda arriba en _ga_ y en _hoshi_; solo baja al final, en _i_.
