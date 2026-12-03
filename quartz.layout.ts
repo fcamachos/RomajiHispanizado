@@ -28,14 +28,14 @@ export const defaultContentPageLayout: PageLayout = {
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
-    Component.Search(),
-    Component.Darkmode(),
-    Component.MobileOnly(Component.Explorer({ title: "Explorar", folderClickBehavior: "collapse" })),
-    Component.DesktopOnly(Component.TableOfContents()),
+    Component.Flex({
+      components: [{ Component: Component.Search(), grow: true }, { Component: Component.Darkmode() }],
+    }),
+    Component.Explorer({ title: "Explorar", folderClickBehavior: "collapse" }),
   ],
   right: [
-    Component.DesktopOnly(Component.Explorer({ title: "Explorar", folderClickBehavior: "collapse" })),
     Component.Graph(),
+    Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
 }
@@ -46,8 +46,9 @@ export const defaultListPageLayout: PageLayout = {
   left: [
     Component.PageTitle(),
     Component.MobileOnly(Component.Spacer()),
-    Component.Search(),
-    Component.Darkmode(),
+    Component.Flex({
+      components: [{ Component: Component.Search(), grow: true }, { Component: Component.Darkmode() }],
+    }),
     Component.Explorer({ title: "Explorar", folderClickBehavior: "collapse" }),
   ],
   right: [],

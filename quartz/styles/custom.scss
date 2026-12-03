@@ -1,9 +1,3 @@
 @use "./base.scss";
 
 // put your custom CSS here!
-
-// Menú del móvil: el explorador va dentro de MobileOnly (display: block),
-// así que el z-index del botón solo funciona si está posicionado.
-.explorer .mobile-explorer {
-  position: relative;
-}
