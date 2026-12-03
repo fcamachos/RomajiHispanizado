@@ -1,7 +1,14 @@
+---
+title: Posición
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2025-06-09 16:52
+---
 # 下
 *した, shîtá, もと, motó*
-Shîtá: Debajo, abajo, joven, fondo, por debajo, justo después de. 
-Motó: bajo (guía, supervisión, reglas, la ley...)
+Shîtá: debajo, abajo, fondo, por debajo, justo después de.
+Motó: bajo (guía, supervisión, reglas, la ley...).
 
 ---
 # 下げる

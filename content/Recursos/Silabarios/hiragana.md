@@ -1,17 +1,16 @@
 ---
-title: "hiragana"
+title: Hiragana
 draft: false
 tags: 
 description: Una propuesta para aprender japonés de manera conversacional
 date: 2025-01-07 13:35
 ---
-# Hiragana
 平仮名
 
-El hiragana es uno de los dos silabarios usados para escribir el japonés. Éste es el que se usa normalmente para las palabras en japonés o cuando se requiere expresar literalmente la pronunciación de algún [[kanji]].
+El _hiragana_ es uno de los dos silabarios usados para escribir el japonés. Se usa para las partículas y las terminaciones de las palabras (por ejemplo, las conjugaciones), para las palabras japonesas que no se escriben con [[kanji]] y para indicar cómo se lee un kanji (_furigana_).
 
-A continuación se deja una tabla de los posibles fonemas relacionados a cada símbolo. 
-Recuerde que debe usarse la fonetización estándar del [[02#Romaji estandarizado|romaji estandarizado]].
+A continuación tienes una tabla con la lectura de cada símbolo.
+Recuerda que en la tabla se usa el [[02#Fundamentos del romaji estándar|romaji estándar]] (Hepburn).
 
 
 |       |   あ a   |   い i    |   う  u   |  え  e   |  お  o   |   ゃ  ya   |   ゅ  yu   |   ょ  yo   |     |

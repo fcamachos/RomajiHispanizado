@@ -1,3 +1,10 @@
+---
+title: Números
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2025-06-09 16:52
+---
 # 一
 *いち, ichí*
 Uno. 
@@ -42,7 +49,7 @@ Ocho.
 
 ---
 # 九
-*きゅう, kyúu*
+*きゅう, kyúu, く, ku*
 Nueve.
 
 ---
@@ -51,8 +58,9 @@ Nueve.
 Diez.
 
 ---
-
 # 一つ
 *ひとつ, hîtotsu*
 Una cosa. (Numeral)
 Por un lado, en primer lugar. (al enumerar razones o argumentos)
+
+---

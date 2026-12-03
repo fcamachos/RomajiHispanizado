@@ -1,11 +1,15 @@
-
-# Locuciones 
-
-También llamadas frases idiomáticas, son combinaciones fijas de dos o más palabras que tienen un significado unitario diferente al significado literal de las palabras que las componen y funcionan gramaticalmente como una sola unidad.
+---
+title: Locuciones
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2025-06-09 16:52
+---
+También llamadas frases idiomáticas, son combinaciones fijas de dos o más palabras que funcionan gramaticalmente como una sola unidad y cuyo significado, muchas veces, no se deduce de las palabras que las componen.
 
 Algunos ejemplos son:
 
-**Locuciones Nominales (funcionan como sustantivos):**
+## Locuciones nominales (funcionan como sustantivos)
 
 - **caballo de batalla:** (tema o argumento principal que se defiende con insistencia)
 - **cabeza de turco:** (persona a la que se culpa de lo que han hecho otros)
@@ -20,15 +24,14 @@ Algunos ejemplos son:
 - **punto de vista:** (opinión o manera de considerar algo)
 - **viejo verde:** (hombre mayor con interés sexual inapropiado hacia personas más jóvenes)
 
-**Locuciones Adjetivas (funcionan como adjetivos):**
+## Locuciones adjetivas (funcionan como adjetivos)
 
 - **de buena fe:** (honesto, sincero)
 - **de poca monta:** (de escaso valor o importancia)
 - **de primera mano:** (directamente, sin intermediarios)
 - **en carne viva:** (sensible, afectado profundamente)
-- **sin ton ni son:** (sin motivo ni razón)
 
-**Locuciones Adverbiales (funcionan como adverbios):**
+## Locuciones adverbiales (funcionan como adverbios)
 
 - **a ciegas:** (sin ver, sin información)
 - **a menudo:** (frecuentemente)
@@ -40,9 +43,10 @@ Algunos ejemplos son:
 - **en un abrir y cerrar de ojos:** (muy rápidamente)
 - **por lo tanto:** (consecuentemente)
 - **sin embargo:** (no obstante)
+- **sin ton ni son:** (sin motivo ni razón)
 - **tarde o temprano:** (en algún momento futuro)
 
-**Locuciones Verbales (funcionan como verbos):**
+## Locuciones verbales (funcionan como verbos)
 
 - **echar de menos:** (extrañar)
 - **hacer caso:** (prestar atención)
@@ -51,11 +55,11 @@ Algunos ejemplos son:
 - **tener en cuenta:** (considerar)
 - **tomar el pelo:** (burlarse de alguien)
 
-**Locuciones Conjuntivas (funcionan como conjunciones):**
+## Locuciones conjuntivas (funcionan como conjunciones)
 
 - **a pesar de que:** (aunque)
 - **con tal de que:** (siempre que)
-- **sin embargo:** (no obstante)
+- **ya que:** (porque)
 
 ## No confundir con palabras compuestas
 

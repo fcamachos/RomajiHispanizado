@@ -22,20 +22,20 @@ Por eso, **solo en esta nota**, la partícula lleva tilde cuando se queda alta: 
 > | --- | --- | --- | --- |
 > | 鼻がほしい | は**ながほし**ꜜい | haná gá hoshíi | Quiero una nariz |
 > | 花がほしい | は**な**ꜜがほ**し**ꜜい | haná ga hoshíi | Quiero una flor |
-> | 鼻をください | は**なをくださ**ꜜい | haná ó kudasái | Deme una nariz |
-> | 花をください | は**な**ꜜをください | haná o kudasái | Deme una flor |
+> | 鼻をください | は**なをくださ**ꜜい | haná ŵó kudasái | Deme una nariz |
+> | 花をください | は**な**ꜜをください | haná ŵo kudasái | Deme una flor |
 
 ## Después de una bajada, lo que sigue queda bajo
 
 Cuando el tono baja, lo normal es que no vuelva a subir hasta la siguiente frase. En 花をください, _kudasái_ pierde su subida y se dice entera en tono bajo. Lo mismo pasa con _desu_:
 
-> [!example] Con _desu_
+> [!example] Con _desû_
 > | Japonés | Melodía | Español |
 > | --- | --- | --- |
 > | 酒です | さ**けで**ꜜす | Es alcohol |
 > | 鮭です | **さ**ꜜけです | Es salmón |
 
-Con _saké_ (_heiban_), _desu_ se queda arriba hasta la _de_; con _sake_ (_atamadaka_), el tono ya bajó y _desu_ suena bajo.
+Con _saké_ (_heiban_), _desû_ se queda arriba hasta la _de_; con _sake_ (_atamadaka_), el tono ya bajó y _desû_ suena bajo.
 
 ## Las preguntas suben al final
 
@@ -43,14 +43,14 @@ En una pregunta con _ka_, la voz sube al final, como en español: _¿saké desû
 
 ## Cuento: «Quiero una nariz»
 
-Fíjate en la melodía con la que el oni pide su nariz.
+Fíjate en la melodía con la que el _oní_ pide su nariz.
 
 > [!hint] Japonés
 > むかしむかし、山(やま)にひとりのおにが住(す)んでいました。このおには、とてもやさしかったですが、顔(かお)に鼻(はな)がありませんでした。
 >> [!success] $\mathtt{r \bar{o} maji}_{Ñ}$
 >> Mukashí mukashí, yamá ni hîtori no oní ga sunde imáshîta. Konó oní ḧa, totemó yasashîkátta desu ga, kaó ní haná gá arimasén deshîta.
 
-Érase una vez un demonio (_oni_) que vivía solo en la montaña. Este demonio era muy amable, pero no tenía nariz en su rostro.
+Érase una vez un demonio (_oní_) que vivía solo en la montaña. Este demonio era muy amable, pero no tenía nariz en su rostro.
 
 > [!hint] Japonés
 > おにはいつも「はながほしい、はながほしい」と言(い)っていました。
@@ -62,7 +62,7 @@ El demonio siempre decía: «Quiero una nariz, quiero una nariz».
 > [!hint] Japonés
 > ある日(ひ)、おには町(まち)へ行(い)きました。町(まち)の人(ひと)たちは、おにを見(み)てびっくりしました。
 >> [!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->> Aru hi, oní ḧa machí e ikimáshîta. Machí no hîtótachi ḧa, oní o mite bikkuri shimáshîta.
+>> Aru hi, oní ḧa machí e ikimáshîta. Machí no hîtótachi ḧa, oní ŵo mite bikkuri shimáshîta.
 
 Un día, el demonio fue al pueblo. La gente del pueblo se sorprendió mucho al ver al demonio.
 
@@ -76,7 +76,7 @@ El demonio gritó con voz fuerte: «¡Quiero una nariz!».
 > [!hint] Japonés
 > しかし、町(まち)の人(ひと)たちは「花(はな)がほしい」と言(い)っていると思(おも)いました。そこで、きれいな赤(あか)い花(はな)をおににあげました。
 >> [!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->> Shîkashi, machí no hîtótachi ḧa «haná ga hoshíi» to itté irú to omoimáshîta. Sokodé, kireî na akaí haná o oní ni agemáshîta.
+>> Shîkashi, machí no hîtótachi ḧa «haná ga hoshíi» to itté irú to omoimáshîta. Sokodé, kireî na akaí haná ŵo oní ni agemáshîta.
 
 Sin embargo, la gente del pueblo pensó que decía «quiero una flor». Entonces, le dieron una hermosa flor roja al demonio.
 
@@ -87,8 +87,8 @@ Sin embargo, la gente del pueblo pensó que decía «quiero una flor». Entonces
 
 El demonio se sorprendió un poco, pero pensó que esa flor era muy hermosa. El demonio dijo «gracias» y regresó contento a la montaña.
 
-> [!tip] ¿Qué debió decir el oni?
-> El oni quería una nariz, pero siempre lo decía con la melodía de la flor: la voz bajaba después de _na_ y _ga_ sonaba baja.
+> [!tip] ¿Qué debió decir el _oní_?
+> El _oní_ quería una nariz, pero siempre lo decía con la melodía de la flor: la voz bajaba después de _na_ y _ga_ sonaba baja.
 >
 > | | Melodía | $\mathtt{r \bar{o} maji}_{Ñ}$ | Se entiende |
 > | --- | --- | --- | --- |

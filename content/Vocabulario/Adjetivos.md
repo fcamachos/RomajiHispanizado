@@ -1,3 +1,10 @@
+---
+title: Adjetivos
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2025-06-09 16:52
+---
 # 大きい
 *おおきい, ookíi*
 Grande. 
@@ -15,11 +22,11 @@ Gusta, agrada. Favorito. Estar enamorado.
 ---
 # 嬉しい
 *うれしい, ureshíi*
-Feliz, content@. 
+Feliz, contento, contenta.
 
 ---
 # 美しい
 *うつくしい, utsûkushíi* 
-Hermos@, bell@. 
+Hermoso, hermosa; bello, bella.
 
 ---

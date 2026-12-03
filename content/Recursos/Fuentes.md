@@ -1,10 +1,15 @@
-# Fuentes
-
+---
+title: Fuentes
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2026-11-25 22:54
+---
 Las melodías de las palabras (qué moras suenan altas y cuáles bajas) y la desvocalización que uso en estos apuntes no son inventadas: las tomé de dos herramientas gratuitas de la Universidad de Tokio (laboratorios Minematsu y Saito). Las dos describen el japonés de Tokio, que es el que seguimos aquí (ver [[acento tonal]]).
 
 ## OJAD
 
-[OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/) (_Online Japanese Accent Dictionary_) es un diccionario de acento en línea para estudiantes y profesores de japonés. Recoge la melodía de unos 9 000 sustantivos y de unos 3 500 verbos y adjetivos, con sus conjugaciones básicas.
+[OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/) (_Online Japanese Accent Dictionary_) es un diccionario de acento en línea para estudiantes y profesores de japonés. Recoge la melodía de unos 9000 sustantivos y de unos 3500 verbos y adjetivos, con sus conjugaciones básicas.
 
 Lo uso para **las palabras sueltas**: de ahí sale la sílaba con énfasis y, con ella, la [[03#Dónde va la tilde|tilde]].
 

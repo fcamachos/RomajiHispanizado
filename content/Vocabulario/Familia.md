@@ -1,3 +1,10 @@
+---
+title: Familia
+draft: false
+tags: 
+description: Una propuesta para aprender japonés de manera conversacional
+date: 2025-06-09 16:52
+---
 # お母さん
 *おかあさん, okáasan*
 Madre. (Respetuoso: para hablar de la madre de otra persona o para dirigirse a la propia)
@@ -26,7 +33,6 @@ Hermano mayor. (Respetuoso: para hablar del hermano de otra persona o para dirig
 # 兄
 *あに, ani*
 Hermano mayor. (Humilde: para hablar del propio hermano ante otras personas)
-
 
 ---
 # お姉さん

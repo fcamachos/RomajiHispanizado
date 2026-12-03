@@ -23,6 +23,10 @@ Por supuesto, si tu meta es vivir o trabajar en Japón, tarde o temprano necesit
 >[!hint]
 >Estos materiales buscan democratizar el acceso al japonés hablado, reconociendo que no todos los aprendices persiguen un dominio completo de la escritura.
 
+## Vocabulario
+
+Glosarios con las palabras que aparecen en estos apuntes, con su lectura en _kana_ y en $\mathtt{r \bar{o} maji}_{Ñ}$:
+[[Adjetivos]] · [[Animales]] · [[Familia]] · [[Frutas y Verduras|Frutas y verduras]] · [[Números]] · [[Países]] · [[Posición]] · [[Pronombres]] · [[Sustantivos]] · [[Verbos]]
 
 ---
 **Navegación**:  

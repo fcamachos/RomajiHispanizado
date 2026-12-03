@@ -34,3 +34,5 @@ Veamos un ejemplo en la siguiente tabla:
 > | Gracias | ありがとう |  arígatoû | $\mathtt{arígatoo}$ |
 > | Profesor | 先生 | senséî | $\mathtt{sensée}$ |
 
+> [!note] Una excepción: _ŵo_
+> La partícula を se escribe _ŵo_: la _w_ no suena y se pronuncia $\mathtt{o}$. Ver [[Partículas especiales]].

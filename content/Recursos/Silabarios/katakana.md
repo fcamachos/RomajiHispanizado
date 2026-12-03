@@ -1,17 +1,16 @@
 ---
-title: "katakana"
+title: Katakana
 draft: false
 tags: 
 description: Una propuesta para aprender japonés de manera conversacional
 date: 2025-01-07 15:16
 ---
-# Katakana
 片仮名
 
-El katakana es uno de los dos silabarios usados para escribir el japonés. Éste es el que se usa normalmente para los extranjerismos y onomatopeyas.
+El _katakana_ es uno de los dos silabarios usados para escribir el japonés. Se usa sobre todo para los extranjerismos y las onomatopeyas, y también para los nombres de especies en los textos científicos o para resaltar una palabra.
 
-A continuación se deja una tabla de los posibles fonemas relacionados a cada símbolo. 
-Recuerde que debe usarse la fonetización estándar del [[02#Romaji estandarizado|romaji estandarizado]].
+A continuación tienes una tabla con la lectura de cada símbolo.
+Recuerda que en la tabla se usa el [[02#Fundamentos del romaji estándar|romaji estándar]] (Hepburn).
 
 
 |       |   ア a    |   イ i    |   ウ  u   |   エ  e   |   オ  o   |   ヤ  ya   |   ユ  yu   |   ヨ  yo   |     |
@@ -32,3 +31,5 @@ Recuerde que debe usarse la fonetización estándar del [[02#Romaji estandarizad
 |   w   | ワ<br>wa  | ウィ<br>wi |          | ウェ<br>we | ヲ<br>wo  |           |           |           |     |
 |   v   | ヴァ<br>va | ヴィ<br>vi | ヴ<br>vu  | ヴェ<br>ve | ヴォ<br>vo |           |           |           |     |
 |   n   |          |          |          |          |          |           |           |           | ン   |
+
+En _katakana_, las vocales largas se marcan con la raya ー (_chōon_): ゲーム, _gēmu_. En el $\mathtt{r \bar{o} maji}_{Ñ}$ se escriben con [[macrón]].
