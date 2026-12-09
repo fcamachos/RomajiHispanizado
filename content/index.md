@@ -30,6 +30,9 @@ Por supuesto, si tu meta es vivir o trabajar en Japón, tarde o temprano necesit
 Glosarios con las palabras que aparecen en estos apuntes, con su lectura en _kana_ y en $\mathtt{r \bar{o} maji}_{Ñ}$:
 [[Adjetivos]] · [[Animales]] · [[Familia]] · [[Frutas y Verduras|Frutas y verduras]] · [[Números]] · [[Países]] · [[Posición]] · [[Pronombres]] · [[Sustantivos]] · [[Verbos]]
 
+## Kanji
+Fichas de los kanji más básicos, con sus lecturas, cómo se escriben y palabras para practicarlos, ordenadas por niveles del JLPT: [[Kanji N5|N5]] · [[Kanji N4|N4]] · [[Kanji N3|N3]] · [[Kanji N2|N2]] · [[Kanji N1|N1]].
+
 ---
 **Navegación**:  
 [[01|Siguiente ►]]
