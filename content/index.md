@@ -1,5 +1,5 @@
 ---
-title: "rōmajiₙ: romaji para hispanohablantes"
+title: Romaji Hispanizado
 draft: false
 tags: 
 description: Una propuesta para aprender japonés de manera conversacional
