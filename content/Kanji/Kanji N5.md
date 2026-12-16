@@ -20,7 +20,7 @@ Para seguir estas fichas hace falta conocer el [[hiragana]] y el [[katakana]].
 - **Otras lecturas:** no están en la tabla oficial de kanji de uso común (常用漢字表); son antiguas, de nombres propios o variantes.
 - **Relaciones:** las piezas con las que se forma el kanji.
 - **Trazos** y **Nemotecnia:** cómo se escribe y una frase para recordarlo.
-- **Usos:** palabras que usan el kanji, en $\mathtt{r \bar{o} maji}_{Ñ}$.
+- **Usos:** palabras que usan el kanji, en $\mathtt{r \bar{o} maji}_{Ñ}$, con su acento. Hay al menos una por cada lectura común.
 
 > [!note] Sobre las relaciones
 > Las piezas de «Relaciones» **no son los radicales oficiales** del análisis tradicional. Para simplificar, uso los símbolos del katakana a los que se parecen (ロ, ノ, ク…) y algunas formas propias, que están en `Trazos/`.
