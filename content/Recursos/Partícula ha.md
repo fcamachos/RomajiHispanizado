@@ -17,4 +17,4 @@ Veamos entonces que, por lo menos en español, este símbolo está completamente
 > [!example] _ha_ y _ḧa_ en una misma oración
 > | Japonés |  $\mathtt{r \bar{o} maji}_{Ñ}$ | Español |
 > | --- |  --- | --- | 
-> |あなたの歯は綺麗です| Anáta no ha ḧa kireî desû | Tus dientes están limpios |
+> |あなたの歯は綺麗です| Anáta no há ḧa kíreî desû | Tus dientes están limpios |

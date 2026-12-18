@@ -6,7 +6,7 @@ description: Una propuesta para aprender japonés de manera conversacional
 date: 2025-06-09 16:52
 ---
 # 投げる
-*なげる, nageru*
+*なげる, nagéru*
 Tirar, arrojar, lanzar. 
 Enfrentar la derrota, rendirse, abandonar.
 

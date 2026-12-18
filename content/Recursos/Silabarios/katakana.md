@@ -32,4 +32,4 @@ Recuerda que en la tabla se usa el [[02#Fundamentos del romaji estándar|romaji 
 |   v   | ヴァ<br>va | ヴィ<br>vi | ヴ<br>vu  | ヴェ<br>ve | ヴォ<br>vo |           |           |           |     |
 |   n   |          |          |          |          |          |           |           |           | ン   |
 
-En _katakana_, las vocales largas se marcan con la raya ー (_chōon_): ゲーム, _gēmu_. En el $\mathtt{r \bar{o} maji}_{Ñ}$ se escriben con [[macrón]].
+En _katakana_, las vocales largas se marcan con la raya ー (_chōon_): ゲーム, en Hepburn _gēmu_. En el $\mathtt{r \bar{o} maji}_{Ñ}$, la raya se escribe como una vocal más, con [[macrón]]: _géēmu_.

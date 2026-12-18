@@ -11,12 +11,12 @@ Madre. (Respetuoso: para hablar de la madre de otra persona o para dirigirse a l
 
 ---
 # 母
-*はは, haha*
+*はは, háha*
 Madre. (Humilde: para hablar de la propia madre ante otras personas)
 
 ---
 # お父さん
-*おとうさん, otoûsan*
+*おとうさん, otóûsan*
 Padre. (Respetuoso: para hablar del padre de otra persona o para dirigirse al propio)
 
 ---
@@ -31,7 +31,7 @@ Hermano mayor. (Respetuoso: para hablar del hermano de otra persona o para dirig
 
 ---
 # 兄
-*あに, ani*
+*あに, áni*
 Hermano mayor. (Humilde: para hablar del propio hermano ante otras personas)
 
 ---
@@ -46,12 +46,12 @@ Hermana mayor. (Humilde: para hablar de la propia hermana ante otras personas)
 
 ---
 # 弟
-*おとうと, otoûtó*
+*おとうと, otóûtó*
 Hermano menor.
 
 ---
 # 妹
-*いもうと, imoûtó*
+*いもうと, imóûtó*
 Hermana menor.
 
 ---

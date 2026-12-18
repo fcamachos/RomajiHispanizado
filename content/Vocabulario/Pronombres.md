@@ -6,12 +6,12 @@ description: Una propuesta para aprender japonés de manera conversacional
 date: 2025-06-09 16:52
 ---
 # 私
-*わたし, watashí*
+*わたし, watáshí*
 Yo. (neutro y cortés; el más general)
 
 ---
 # 僕
-*ぼく, boku*
+*ぼく, bóku*
 Yo. (masculino, coloquial)
 
 ---
@@ -32,13 +32,13 @@ Tú. (informal)
 
 ---
 # 彼
-*かれ, kare*
+*かれ, káre*
 Él. 
 Novio. 
 
 ---
 # 彼女
-*かのじょ, kánojo*
+*かのじょ, kánoǰo*
 Ella.
 Novia. 
 
@@ -49,7 +49,7 @@ Nosotros.
 
 ---
 # あなた達
-*あなたたち, anátatachi*
+*あなたたち, anátátachi*
 Ustedes.
 
 ---
@@ -59,7 +59,7 @@ Ellos.
 
 ---
 # 彼女ら
-*かのじょら, kánojora*
+*かのじょら, kánoǰora*
 Ellas. 
 
 ---

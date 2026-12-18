@@ -14,8 +14,8 @@ Un ejemplo de esto sería el siguiente:
 >[!hint] Japonés
 > 私はサッカーが大好きです！
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>¡Watashí ḧa _sakkā_ ga dáisûki desû!
+>>¡Watáshí ḧá _sákkaā_ ga dáisûki desû!
 
 **Traducción:** ¡Me gusta mucho el _soccer_!
 
-Como podemos ver, _sakkā_ (サッカー) es un extranjerismo, tomado del inglés _soccer_, y se reconoce fácilmente por la cursiva sin interrumpir la lectura del resto de la oración.
+Como podemos ver, _sákkaā_ (サッカー) es un extranjerismo, tomado del inglés _soccer_, y se reconoce fácilmente por la cursiva sin interrumpir la lectura del resto de la oración.

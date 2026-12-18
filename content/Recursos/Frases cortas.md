@@ -11,7 +11,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >私は康介です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Watashí ḧa Kóûsûke desû.
+>>Watáshí ḧá Kóûsûke desû.
 
 **Traducción:** Yo soy Kóûsûke.
 
@@ -28,7 +28,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >私は日本人です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Watashí ḧa nihonjín desû.
+>>Watáshí ḧá nihónǰín desû.
 
 **Traducción:** Yo soy japonés.
 
@@ -36,7 +36,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >私はメキシコ人です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Watashí ḧa *mekîshîkó*jin desû.
+>>Watáshí ḧá *mekîshîkó*ǰin desû.
 
 **Traducción:** Yo soy mexicano.
 
@@ -44,7 +44,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >あなたは日本人です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Anáta ḧa nihonjín desû.
+>>Anáta ḧa nihónǰín desû.
 
 **Traducción:** Tú eres japonés.
 
@@ -52,7 +52,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >彼はアメリカ人です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Kare ḧa *ameriká*jin desû.
+>>Káre ḧa *améríká*ǰin desû.
 
 **Traducción:** Él es estadounidense.
 
@@ -60,7 +60,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >彼女はペルー人です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Kánojo ḧa *perū*jin desû.
+>>Kánoǰo ḧa *perúū*ǰin desû.
 
 **Traducción:** Ella es peruana.
 
@@ -68,7 +68,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >私達は日本人じゃありません。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Watáshîtachi ḧa nihonjín ja arimasén.
+>>Watáshîtachi ḧa nihónǰín ǰa arímásén.
 
 **Traducción:** Nosotros no somos japoneses.
 
@@ -76,7 +76,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >あなた達はアメリカ人じゃありません。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Anátatachi ḧa *ameriká*jin ja arimasén.
+>>Anátátachi ḧa *améríká*ǰin ǰa arímásén.
 
 **Traducción:** Ustedes no son estadounidenses.
 
@@ -84,7 +84,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >彼らはペルー人ではありません。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Kárera ḧa *perū*jin deḧa arimasén.
+>>Kárera ḧa *perúū*ǰin deḧa arímásén.
 
 **Traducción:** Ellos no son peruanos.
 
@@ -93,7 +93,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >私は彼女が好きです。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Watashí ḧa kánojo ga sûkí desû.
+>>Watáshí ḧá kánoǰo ga sûkí desû.
 
 **Traducción:** A mí me gusta ella.
 
@@ -101,7 +101,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >あなたは彼が好きです。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Anáta ḧa kare ga sûkí desû.
+>>Anáta ḧa káre ga sûkí desû.
 
 **Traducción:** A ti te gusta él.
 
@@ -110,7 +110,7 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >私もメキシコ人です。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Watashí mo *mekîshîkó*jin desû.
+>>Watáshí mó *mekîshîkó*ǰin desû.
 
 **Traducción:** Yo también soy mexicano.
 
@@ -118,6 +118,6 @@ date: 2025-06-09 16:52
 >[!hint] Japonés
 >彼女も嬉しいです。
 >>[!success] $\mathtt{r \bar{o} maji}_{Ñ}$
->>Kánojo mo ureshíi desû.
+>>Kánoǰo mo uréshíi desû.
 
 **Traducción:** Ella también está feliz.

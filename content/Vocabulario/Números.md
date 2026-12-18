@@ -14,7 +14,7 @@ Uno.
 
 ---
 # 二
-*に, ni*
+*に, ní*
 Dos. 
 
 ---
@@ -24,12 +24,12 @@ Tres.
 
 ---
 # 四
-*よん, yon, し, shi*
+*よん, yón, し, shí*
 Cuatro.
 
 ---
 # 五
-*ご, go*
+*ご, gó*
 Cinco. 
 
 ---
@@ -39,7 +39,7 @@ Seis.
 
 ---
 # 七
-*しち, shîchí, なな, nana*
+*しち, shîchí, なな, nána*
 Siete. 
 
 ---
@@ -49,17 +49,17 @@ Ocho.
 
 ---
 # 九
-*きゅう, kyúu, く, ku*
+*きゅう, kyúu, く, kú*
 Nueve.
 
 ---
 # 十
-*じゅう, júu, とお, tóo*
+*じゅう, ǰúu, とお, tóo*
 Diez.
 
 ---
 # 一つ
-*ひとつ, hîtotsu*
+*ひとつ, hîtótsu*
 Una cosa. (Numeral)
 Por un lado, en primer lugar. (al enumerar razones o argumentos)
 

@@ -11,7 +11,7 @@ Frijoles, habas, habichuelas.
 
 ---
 # ジャガイモ
-*ジャガイモ, jagaimó*
+*ジャガイモ, ǰagáímó*
 Papa, patata.
 
 ---

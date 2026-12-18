@@ -20,7 +20,7 @@ Lo uso para **las palabras sueltas**: de ahí sale la sílaba con énfasis y, co
 La uso para:
 - **las oraciones**, porque la melodía de una palabra cambia dentro de una oración;
 - **la desvocalización** (el [[acento circunflejo]] sobre _i_ y _u_), porque la voz masculina de OJAD pronuncia las vocales sin desvocalizarlas, a diferencia de como se habla normalmente;
-- **las palabras que no están en OJAD**, como _perū_ (ペルー).
+- **las palabras que no están en OJAD**, como _péruū_ (ペルー).
 
 Suzuki-kun calcula la melodía de forma automática, así que, como advierte la propia página, no siempre acierta.
 

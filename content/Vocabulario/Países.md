@@ -16,12 +16,12 @@ México.
 
 ---
 # ペルー
-*ペルー, perū*
+*ペルー, péruū*
 Perú. 
 
 ---
 # アメリカ
-*アメリカ, ameriká*
-Estados Unidos. (El continente americano se dice アメリカ大陸, _amerika_ tairíku)
+*アメリカ, améríká*
+Estados Unidos. (El continente americano se dice アメリカ大陸, _améríká_ táiriku)
 
 ---

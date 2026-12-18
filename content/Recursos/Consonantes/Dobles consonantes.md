@@ -15,5 +15,5 @@ En la fonetización, los dos puntos marcan esa pausa: $\mathtt{kap:á}$.
 > | Japonés | _hiragana_ | $\mathtt{r \bar{o} maji}_{Ñ}$ | _fonetización_ | Español |
 > | --- | --- | --- | --- | --- | 
 > | 河童  | かっぱ | kappá | $\mathtt{kap:á}$ | Monstruo de estanque |
-> | 結婚する  | けっこんする | kekkón suru | $\mathtt{kek:ón}$ $\mathtt{suru}$ | Casarse |
+> | 結婚する  | けっこんする | kekkón súrú | $\mathtt{kek:ón}$ $\mathtt{súrú}$ | Casarse |
 
