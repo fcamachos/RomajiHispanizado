@@ -49,5 +49,8 @@ Son aquellas con la sílaba tónica en la antepenúltima sílaba o anterior. Est
 
 ---
 
-Aunque hay muchas más reglas en el español, por ahora uso estas para representar algo similar a una sílaba tónica en mi $\mathtt{r \bar{o} maji}_{Ñ}$. 
+Aunque hay muchas más reglas en el español, estas son las básicas.
+
+> [!warning] En el $\mathtt{r \bar{o} maji}_{Ñ}$ no se usan estas reglas
+> En japonés no hay sílaba tónica, sino moras altas y bajas. Por eso, en el $\mathtt{r \bar{o} maji}_{Ñ}$ la tilde marca **cada mora alta**, sin importar si la palabra es aguda, grave o esdrújula: _watáshí_ (私), _uréshíi_ (嬉しい), _néko_ (猫). Lo explico en [[03#Dónde va la tilde|el capítulo 3]].
 

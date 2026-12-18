@@ -18,7 +18,7 @@ Esto da lugar a dos casos:
 - **Después de una consonante**, la vocal casi desaparece y no se alarga nada. Ocurre con la _i_ y la _u_ cuando están entre consonantes sordas (_k, s, sh, t, ch, ts, h, f, p_) o al final de palabras como _desû_ y _masû_. Por ejemplo: _sûkí_ suena casi como «skí».
 - **Después de una vocal**, es decir, en las combinaciones _ou_ (おう) y _ei_ (えい), la _u_ o la _i_ no se pronuncian y alargan la vocal anterior. Por ejemplo: _arígatoû_ suena «arígatoo» y _senséî_ suena «sensée».
 
-Las demás vocales largas escritas en _hiragana_ se transcriben con la vocal doble, sin circunflejo: _ookíi_, _oníisan_, _onéesan_, _kyúu_.
+Las demás vocales largas escritas en _hiragana_ se transcriben con la vocal doble, sin circunflejo: _oókíi_, _oníisan_, _onéesan_, _kyúu_.
 
 >[!warning] No toda _ou_ es una vocal larga
 >En los verbos terminados en う, como 思う (_omóu_, pensar) o 追う (_oú_, perseguir), la _u_ es la terminación del verbo y sí se pronuncia. En esos casos no se usa el circunflejo.

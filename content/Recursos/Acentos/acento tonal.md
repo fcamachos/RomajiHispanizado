@@ -23,18 +23,18 @@ Cada palabra tiene su melodía, es decir, qué moras suenan altas y cuáles baja
 > | Patrón | Qué hace el tono | Melodía | $\mathtt{r \bar{o} maji}_{Ñ}$ | Español |
 > | --- | --- | --- | --- | --- |
 > | _heiban_ (平板型, «plano») | sube y no baja | さ**け** | saké (酒) | alcohol |
-> | _atamadaka_ (頭高型, «alto al principio») | empieza alto y baja | **さ**ꜜけ | sake (鮭) | salmón |
+> | _atamadaka_ (頭高型, «alto al principio») | empieza alto y baja | **さ**ꜜけ | sáke (鮭) | salmón |
 > | _nakadaka_ (中高型, «alto en medio») | sube y baja dentro de la palabra | な**が**ꜜい | nagái (長い) | largo |
 > | _odaka_ (尾高型, «alto al final») | sube y baja en la partícula siguiente | は**し**ꜜ | hashí (橋) | puente |
 
-Más ejemplos: _toûkyóû_ (東京, と**うきょう**, _heiban_), _neko_ (猫, **ね**ꜜこ, _atamadaka_), _ureshíi_ (嬉しい, う**れし**ꜜい, _nakadaka_), _haná_ (花, は**な**ꜜ, _odaka_).
+Más ejemplos: _toûkyóû_ (東京, と**うきょう**, _heiban_), _néko_ (猫, **ね**ꜜこ, _atamadaka_), _uréshíi_ (嬉しい, う**れし**ꜜい, _nakadaka_), _haná_ (花, は**な**ꜜ, _odaka_).
 
 ## _Heiban_ y _odaka_: iguales en la palabra sola
 
-En la palabra sola, el _heiban_ y el _odaka_ suenan igual: el tono sube y se queda arriba hasta el final. La diferencia aparece en la partícula que va después: con el _heiban_ sigue alta, y con el _odaka_ baja. Por ejemplo, 鼻 (nariz) y 花 (flor) se escriben las dos _haná_, pero con が suenan distinto: は**なが** (鼻が) frente a は**な**ꜜが (花が). Lo veremos con más detalle en [[acento en la oración]].
+En la palabra sola, el _heiban_ y el _odaka_ suenan igual: el tono sube y se queda arriba hasta el final. La diferencia aparece en la partícula que va después: con el _heiban_ sigue alta, y con el _odaka_ baja. Por ejemplo, 鼻 (nariz) y 花 (flor) se escriben las dos _haná_, pero con が suenan distinto: は**なが** (鼻が, _haná gá_) frente a は**な**ꜜが (花が, _haná ga_). Lo veremos con más detalle en [[acento en la oración]].
 
 ## ¿Y la tilde?
 
-Una palabra puede tener varias moras altas (と**うきょう**), pero en el $\mathtt{r \bar{o} maji}_{Ñ}$ marco solo una: la última mora alta, justo antes de que baje el tono. Lo explico en [[03#Dónde va la tilde|el capítulo 3]].
+Una palabra puede tener varias moras altas, y en el $\mathtt{r \bar{o} maji}_{Ñ}$ cada una lleva su tilde: _watáshí_ (私, わ**たし**), _uréshíi_ (嬉しい, う**れし**ꜜい). La _n_ (ん), la consonante doble (っ) y las vocales con circunflejo no la llevan, aunque sean altas: _toûkyóû_ (東京, と**うきょう**). Lo explico en [[03#Dónde va la tilde|el capítulo 3]].
 
 [^1]: Los patrones de estos apuntes están tomados de [OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/) y de [Suzuki-kun](https://www.gavo.t.u-tokyo.ac.jp/ojad/phrasing/index). Ver [[Fuentes]].

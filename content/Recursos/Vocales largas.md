@@ -14,11 +14,11 @@ Es importante señalar que este sonido es diferente de la doble vocal española:
 
 Algunos intentos de transliterar este fonema usan una 'h' al final de la vocal a alargar, sin embargo, esto puede generar confusión ya que algunas personas tienden a realizar un sonido aspirado con la garganta similar a cuando decimos _¡Ah!_.  
 
-Aunque en el uso cotidiano del _romaji_ es normal omitir el _macrón_, en mi propuesta de $\mathtt{r \bar{o} maji}_{Ñ}$ lo usaré solo para las palabras en _katakana_, donde la vocal larga se escribe con la raya `ー` (_chōon_), para que el macrón recuerde visualmente a ese signo. Así, escribiremos _rōmaji_ (ローマ字) y procuraremos pronunciarlo de manera correcta. En _hiragana_, las vocales largas se escriben con la vocal doble o, en el caso de _ou_ y _ei_, con un [[acento circunflejo]].
+Aunque en el uso cotidiano del _romaji_ es normal omitir el _macrón_, en mi propuesta de $\mathtt{r \bar{o} maji}_{Ñ}$ lo usaré solo para la raya `ー` (_chōon_) del _katakana_, que escribiremos como **una vocal más**, con macrón, para que recuerde visualmente a ese signo: _géēmu_ (ゲーム), _koṓhíī_ (コーヒー). Ver [[macrón]]. En _hiragana_, las vocales largas se escriben con la vocal doble (_oókíi_) o, en el caso de _ou_ y _ei_, con un [[acento circunflejo]].
 
 > [!example] Vocales largas
 > | Japonés | _kana_ | $\mathtt{r \bar{o} maji}$ (Hepburn) | $\mathtt{r \bar{o} maji}_{Ñ}$ | _fonetización_ | Español |
 > | --- | --- | --- | --- | --- | --- | 
-> | 東京  | とうきょう | Tōkyō | toûkyóû | $\mathtt{tookyóo}$ | Capital del este |
-> | ゲーム  | ゲーム | gēmu | _gēmu_ | $\mathtt{guéemu}$ | Juego |
+> | 東京  | とうきょう | Tōkyō | toûkyóû | $\mathtt{toókyóó}$ | Capital del este |
+> | ゲーム  | ゲーム | gēmu | _géēmu_ | $\mathtt{guéemu}$ | Juego |
 
