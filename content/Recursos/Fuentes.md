@@ -5,7 +5,7 @@ tags:
 description: Una propuesta para aprender japonés de manera conversacional
 date: 2026-11-25 22:54
 ---
-Las melodías de las palabras (qué moras suenan altas y cuáles bajas) y la desvocalización que uso en estos apuntes no son inventadas: las tomé de dos herramientas gratuitas de la Universidad de Tokio (laboratorios Minematsu y Saito). Las dos describen el japonés de Tokio, que es el que seguimos aquí (ver [[acento tonal]]).
+Las melodías de las palabras (qué moras suenan altas y cuáles bajas) y la desvocalización que uso en estos apuntes no son inventadas: las tomé de dos herramientas gratuitas de la Universidad de Tokio (laboratorios Minématsu y Saítoû). Las dos describen el japonés de Toûkyóû, que es el que seguimos aquí (ver [[acento tonal]]).
 
 ## OJAD
 

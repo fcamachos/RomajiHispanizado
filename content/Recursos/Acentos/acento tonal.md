@@ -11,11 +11,11 @@ En español, estamos acostumbrados a que las palabras tengan una sola sílaba t�
 
 En japonés, la entonación se enfoca en algunas _moras_, que son unidades de duración iguales o menores que una sílaba: か es una mora, pero en にほん (*nihon*) la ん final también cuenta como una mora por sí sola (ni・ho・n). Esta entonación dependerá mucho de la zona en donde se esté hablando, es decir, no es la misma acentuación en el norte de Japón que en la capital. 
 
-En estos apuntes nos enfocaremos únicamente en la pronunciación de la capital, Tokio. Además, debemos aclarar que estas acentuaciones son distintas a las del español: no se pronuncian con más fuerza, sino con un **tono más alto** (más agudo), como una nota musical. 
+En estos apuntes nos enfocaremos únicamente en la pronunciación de la capital, Toûkyóû. Además, debemos aclarar que estas acentuaciones son distintas a las del español: no se pronuncian con más fuerza, sino con un **tono más alto** (más agudo), como una nota musical. 
 
 ## Los cuatro patrones
 
-Cada palabra tiene su melodía, es decir, qué moras suenan altas y cuáles bajas. En el japonés de Tokio, por lo general, la primera y la segunda mora tienen tonos distintos: si la primera es baja, la segunda es alta, y al revés. Después, el tono puede bajar una vez o no bajar nunca. Según dónde baje, hay cuatro patrones[^1]:
+Cada palabra tiene su melodía, es decir, qué moras suenan altas y cuáles bajas. En el japonés de Toûkyóû, por lo general, la primera y la segunda mora tienen tonos distintos: si la primera es baja, la segunda es alta, y al revés. Después, el tono puede bajar una vez o no bajar nunca. Según dónde baje, hay cuatro patrones[^1]:
 
 > [!example] Patrones de acento
 > En la columna «Melodía», las moras altas van en **negrita** y ꜜ marca dónde baja el tono.
