@@ -20,7 +20,7 @@ Para seguir estas fichas hace falta conocer el [[hiragana]] y el [[katakana]].
 - **Kun'yomi:** la lectura japonesa, escrita en hiragana. El punto separa el kanji de la parte que se escribe en hiragana: ひと.つ → 一つ.
 - Las lecturas van en una tabla, con su transcripción en $\mathtt{r \bar{o} maji}_{Ñ}$. Las lecturas sueltas no llevan tilde: el acento depende de la palabra en la que aparecen (ver «Usos»).
 - **Uso limitado:** lecturas oficiales que solo aparecen en algunas palabras: むい en 六日 (*muiká*).
-- **Otras lecturas:** no están en la tabla oficial de kanji de uso común (常用漢字表); son antiguas, de nombres propios o variantes.
+- **Otras lecturas:** no están en la tabla oficial de kanji de uso común (常用漢字表). Solo aparecen las que se usan en alguna palabra de «Usos»: -び en 花火 (*hánabi*).
 - **Relaciones:** las piezas con las que se forma el kanji.
 - **Trazos** y **Nemotecnia:** cómo se escribe y una frase para recordarlo.
 - **Usos:** palabras que usan el kanji, en $\mathtt{r \bar{o} maji}_{Ñ}$, con su acento. Hay al menos una por cada lectura común.
