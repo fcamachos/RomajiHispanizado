@@ -11,9 +11,6 @@ Los kanji del nivel N5, el más básico del Examen de Aptitud en Japonés (JLPT)
 
 Para seguir estas fichas hace falta conocer el [[hiragana]] y el [[katakana]].
 
-> [!warning] Notación en revisión
-> Estas fichas todavía usan la notación anterior del $\mathtt{r \bar{o} maji}_{Ñ}$ (por ejemplo, _j_ en lugar de _ǰ_, y una sola tilde por palabra). La notación actual se explica en [[03|el capítulo 3]].
-
 ## Cómo leer una ficha
 - **Significado:** los significados más habituales del kanji.
 - **On'yomi:** la lectura de origen chino, escrita en katakana. Aquí y en *kun'yomi* están las lecturas de la tabla oficial.
